@@ -1,6 +1,6 @@
 # bookdoc
 
-A new Flutter project by Faiq Hussain.
+A new Flutter project by Angelina Martin.
 
 ## Getting Started
 
